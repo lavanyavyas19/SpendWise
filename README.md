@@ -4,11 +4,11 @@ A frontend-only personal finance dashboard built with React, featuring expense t
 
 ## Features
 
-- 📊 **Dashboard**: View spending summaries, income, and budget status
-- 💰 **Transactions**: Add, edit, and delete transactions with full CRUD operations
-- 📈 **Reports**: Monthly spending trends and category-wise breakdowns
-- 🔍 **Insights**: Automatic duplicate detection and overspending alerts
-- 💾 **Local Storage**: All data persists in browser localStorage
+-  **Dashboard**: View spending summaries, income, and budget status
+-  **Transactions**: Add, edit, and delete transactions with full CRUD operations
+-  **Reports**: Monthly spending trends and category-wise breakdowns
+-  **Insights**: Automatic duplicate detection and overspending alerts
+-  **Local Storage**: All data persists in browser localStorage
 
 ## Tech Stack
 
@@ -68,7 +68,7 @@ npm run test:ci
 
 The project includes comprehensive test coverage:
 
-#### ✅ **Calculation Utilities** (100% coverage)
+####  **Calculation Utilities** (100% coverage)
 **File:** `src/utils/__tests__/calculations.test.js`  
 **31 tests** covering:
 - Total spent/income calculations (with and without month filter)
@@ -79,7 +79,7 @@ The project includes comprehensive test coverage:
 - Month-over-month comparisons
 - Edge cases (empty arrays, null values)
 
-#### ✅ **Validation** (96.77% coverage)
+####  **Validation** (96.77% coverage)
 **File:** `src/utils/__tests__/validation.test.js`  
 **12 tests** covering:
 - Form validation rules
@@ -89,7 +89,7 @@ The project includes comprehensive test coverage:
 - Notes length validation
 - Edge cases
 
-#### ✅ **Components** (89.78% coverage)
+####  **Components** (89.78% coverage)
 **File:** `src/components/__tests__/Dashboard.test.jsx`  
 **7 tests** covering:
 - Component rendering with data
